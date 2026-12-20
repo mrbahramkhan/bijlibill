@@ -67,6 +67,11 @@ footer{text-align:center;padding:1.5rem 1rem 2rem;color:var(--m);font-size:.8rem
 <div class="tabs" id="tabs"><button data-t="el">⚡ Electricity</button><button data-t="gas">🔥 Gas</button><button data-t="water">💧 Water</button><button data-t="net">📶 Internet &amp; Phone</button><button data-t="split">🧮 Split &amp; Total</button></div>
 <div id="g-el">
 
+<section class="card" id="billcheck"><h2>🔎 Check Your Original Bill</h2>
+<div class="g"><div><label for="bc">Your electricity company</label><select id="bc"><option>MEPCO</option><option>LESCO</option><option>IESCO</option><option>FESCO</option><option>GEPCO</option><option>PESCO</option><option>HESCO</option><option>QESCO</option><option>SEPCO</option><option>TESCO</option><option>K-Electric</option></select></div>
+<div><label for="br">Reference number (10 to 14 digits)</label><input id="br" inputmode="numeric" autocomplete="off" placeholder="From the top of your bill"></div>
+<div class="f"><label class="chk"><input id="bk" type="checkbox"> Remember this number on this device</label></div></div>
+<button class="btn" id="bo">🔎 Open My Official Bill</button><p class="sm" id="bm">Your bill opens on the official portal in a new tab. We never see or store your number unless you tick "Remember" (it then stays only in your browser). After you see your bill, enter its units and charges below to compare.</p></section>
 <section class="card"><h2>🔢 Calculate Your Bill</h2>
 <div class="g">
 <div class="f"><label for="co">DISCO</label><select id="co"><option>MEPCO</option><option>LESCO</option><option>IESCO</option><option>FESCO</option><option>GEPCO</option><option>PESCO</option><option>HESCO</option><option>QESCO</option><option>SEPCO</option><option>TESCO</option><option>K-Electric</option></select></div>
@@ -274,6 +279,16 @@ function showTab(t,q){TABN.forEach(function(k){$("g-"+k).hidden=k!=t});document.
 document.querySelectorAll("#tabs button").forEach(function(b){b.onclick=function(){showTab(b.dataset.t)}});
 var TAB0="el",HH=location.hash.slice(1)||new URLSearchParams(location.search).get("tab")||"";showTab(TABN.indexOf(HH)>=0?HH:TAB0,1);
 var DP=new URLSearchParams(location.search).get("disco");if(DP){var op=[].slice.call($("co").options).filter(function(o){return o.text.toLowerCase().replace("-","")==DP.toLowerCase().replace("-","")})[0];if(op)op.selected=true}
+// official bill check: opens the official portal, nothing is sent to this site
+var PORTAL={"MEPCO":"https://bill.pitc.com.pk/mepcobill","K-Electric":"https://www.ke.com.pk/"};
+try{var sv=localStorage.getItem("bb_ref");if(sv){$("br").value=sv;$("bk").checked=true}}catch(e){}
+$("bc").value=$("co").value;$("co").onchange=function(){$("bc").value=this.value};
+$("bo").onclick=function(){var v=$("br").value.replace(/\D/g,""),m=$("bm"),d=$("bc").value;
+ if(v.length<10||v.length>14){m.textContent="Enter the 10 to 14 digit reference number printed at the top of your bill.";return}
+ try{if($("bk").checked)localStorage.setItem("bb_ref",v);else localStorage.removeItem("bb_ref")}catch(e){}
+ if(navigator.clipboard)navigator.clipboard.writeText(v).catch(function(){});
+ m.innerHTML=d=="K-Electric"?"K-Electric bills are checked on K-Electric's own website with your account number. Your number was copied.":"Number copied. On the official page "+(PORTAL[d]?"":"choose <b>"+d+"</b>, then ")+"paste it and submit. Then enter the bill's units below to compare.";
+ window.open(PORTAL[d]||"https://bill.pitc.com.pk/","_blank","noopener")};
 // slab table
 var p0=0;$("st").innerHTML="<tr><th>Unprotected</th><th>Rs/unit</th></tr>"+UNPROT.map(function(s){var l=(p0+1)+(s[0]>1e8?"+":"-"+s[0]);p0=s[0];return"<tr><td>"+l+"</td><td>"+s[1].toFixed(2)+"</td></tr>"}).join("")+"<tr><th>Protected</th><th></th></tr><tr><td>1-100</td><td>"+PROT[0][1]+"</td></tr><tr><td>101-200</td><td>"+PROT[1][1]+"</td></tr>";
 $("upd").textContent="Base rates (excluding taxes and adjustments). Sources differ slightly, so always compare with your own bill.";$("ld").textContent=CHECKED;
