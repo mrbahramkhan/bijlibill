@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://utilitybill.vercel.app/</loc><lastmod>2026-11-15</lastmod></url>
+<url><loc>https://utilitybill.vercel.app/gas-bill-calculator</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://utilitybill.vercel.app/mobile-load-tax-calculator</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/guides</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/about</loc><lastmod>2026-11-15</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/privacy</loc><lastmod>2026-11-15</lastmod></url>
@@ -18,7 +20,8 @@
 <url><loc>https://utilitybill.vercel.app/guides/inverter-ac-kyun-behtar-hai</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/guides/meter-reading-khud-kaise-lein</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/guides/net-metering-aur-net-billing-mein-farq</loc><lastmod>2026-11-15</lastmod></url>
-<url><loc>https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain</loc><lastmod>2026-11-15</lastmod></url>
+<url><loc>https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/guides/sardiyon-mein-gas-ka-bill-kam-kaise-karein</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://utilitybill.vercel.app/guides/solar-lagwane-se-pehle-kya-dekhein</loc><lastmod>2026-11-20</lastmod></url>
+<url><loc>https://utilitybill.vercel.app/guides/units-ke-hisaab-se-bijli-ka-bill</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

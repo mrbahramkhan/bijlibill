@@ -3,6 +3,8 @@
 
 ## Tools
 - [Utility bill calculators](https://utilitybill.vercel.app/): electricity, gas, water, internet and phone, split and total, solar
+- [Gas bill calculator](https://utilitybill.vercel.app/gas-bill-calculator)
+- [Mobile load tax calculator](https://utilitybill.vercel.app/mobile-load-tax-calculator)
 
 ## Guides (Roman Urdu)
 - [AC ka Bijli Bill Kitna Aata Hai? Hisaab Khud Lagayein](https://utilitybill.vercel.app/guides/ac-ka-bijli-bill-kitna-aata-hai)
@@ -22,6 +24,7 @@
 - [Protected Bijli Consumer Kaun Hota Hai aur Kaise Bante Hain?](https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain)
 - [Sardiyon Mein Gas ka Bill Kam Kaise Karein](https://utilitybill.vercel.app/guides/sardiyon-mein-gas-ka-bill-kam-kaise-karein)
 - [Solar Lagwane Se Pehle Kya Dekhein? (Net Billing ke Baad)](https://utilitybill.vercel.app/guides/solar-lagwane-se-pehle-kya-dekhein)
+- [Bijli ka Bill Kitne Units Par Kitna Aata Hai (100 se 1500 Units Tak)](https://utilitybill.vercel.app/guides/units-ke-hisaab-se-bijli-ka-bill)
 
 ## About
 - [Methodology, sources and contact](https://utilitybill.vercel.app/about)

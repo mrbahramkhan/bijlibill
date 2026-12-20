@@ -114,12 +114,12 @@
   },
   {
    "source": "/gas",
-   "destination": "/?tab=gas",
+   "destination": "/gas-bill-calculator",
    "permanent": true
   },
   {
    "source": "/gas.html",
-   "destination": "/?tab=gas",
+   "destination": "/gas-bill-calculator",
    "permanent": true
   },
   {
@@ -134,12 +134,12 @@
   },
   {
    "source": "/internet",
-   "destination": "/?tab=net",
+   "destination": "/mobile-load-tax-calculator",
    "permanent": true
   },
   {
    "source": "/internet.html",
-   "destination": "/?tab=net",
+   "destination": "/mobile-load-tax-calculator",
    "permanent": true
   },
   {

@@ -13,5 +13,12 @@ Not official. Always verify against your own bill, NEPRA, OGRA or your DISCO.
 ## Solar
 - Net metering netted exported units 1:1. Net billing pays a lower buyback rate (sources report Rs 8.13 to Rs 13/unit) and applies to new connections; agreements signed before 9 February 2026 reportedly keep old terms. Rules are still changing.
 
+## Mobile prepaid load (2026)
+- 15% withholding tax is deducted on recharge and 19.5% GST is charged on usage. Rs 100 recharge gives about Rs 72.77 usable balance (100 / 1.15 / 1.195). Rate source: PTA statements as reported by ProPakistani, ARY News and TechJuice.
+
+## Slab method
+- For unprotected consumers all units are charged at the rate of the slab they fall in (NEPRA policy guideline 2022). Example: 201 units x Rs 33.10.
+- 27 Oct 2026: the power minister said the government is working to end the six-month higher-rate rule and considering raising the 200-unit threshold to 250; not confirmed as implemented.
+
 ## Contact
 mrbkglt@gmail.com
