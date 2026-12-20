@@ -5,6 +5,7 @@
 - [Utility bill calculators](https://utilitybill.vercel.app/): electricity, gas, water, internet and phone, split and total, solar
 
 ## Guides (Roman Urdu)
+- [Bijli ka Bill Ghalat Aaye To Kya Karein? (Step by Step)](https://utilitybill.vercel.app/guides/bijli-ka-bill-ghalat-aaye-to-kya-karein)
 - [Bijli ka Bill Kaise Calculate Karein: Slab, FPA, QTR aur GST Samjhein](https://utilitybill.vercel.app/guides/bijli-ka-bill-kaise-calculate-karein)
 - [Bijli, Gas aur Internet ka Bill Kaise Baantein aur Monthly Budget Banayein](https://utilitybill.vercel.app/guides/bill-split-aur-monthly-budget)
 - [Pakistan ki Bijli Companies (DISCOs): Aap Ke Ilaqay Ko Kaun Si Company Bijli Deti Hai?](https://utilitybill.vercel.app/guides/disco-companies-pakistan)
@@ -12,8 +13,11 @@
 - [Bijli ka Bill Online Kaise Check Karein (MEPCO, LESCO, IESCO, FESCO)](https://utilitybill.vercel.app/guides/electricity-bill-online-check)
 - [Gas ka Bill Kaise Calculate Karein (SNGPL aur SSGC)](https://utilitybill.vercel.app/guides/gas-bill-kaise-calculate-karein)
 - [Internet aur Mobile Bill Par Tax Kaise Nikalein (Cost per GB ke Saath)](https://utilitybill.vercel.app/guides/internet-aur-mobile-bill-par-tax)
+- [Meter Reading Khud Kaise Lein aur Units Kaise Nikalein](https://utilitybill.vercel.app/guides/meter-reading-khud-kaise-lein)
 - [Net Metering aur Net Billing Mein Kya Farq Hai? (Solar 2026)](https://utilitybill.vercel.app/guides/net-metering-aur-net-billing-mein-farq)
 - [Protected Bijli Consumer Kaun Hota Hai aur Kaise Bante Hain?](https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain)
+- [Sardiyon Mein Gas ka Bill Kam Kaise Karein](https://utilitybill.vercel.app/guides/sardiyon-mein-gas-ka-bill-kam-kaise-karein)
+- [Solar Lagwane Se Pehle Kya Dekhein? (Net Billing ke Baad)](https://utilitybill.vercel.app/guides/solar-lagwane-se-pehle-kya-dekhein)
 
 ## About
 - [Methodology, sources and contact](https://utilitybill.vercel.app/about)
