@@ -1,0 +1,17 @@
+# UtilityBill.pk key facts (last checked November 2026)
+Not official. Always verify against your own bill, NEPRA, OGRA or your DISCO.
+
+## Electricity (Pakistan, residential, base rates before taxes, unprotected)
+- 1-100 units: Rs 22.44/unit; 101-200: Rs 28.91; 201-300: Rs 33.10; 301-400: Rs 37.99; 401-500: Rs 40.22; 501-600: Rs 41.62; 601-700: Rs 42.76; above 700: Rs 47.69.
+- Bill = units x slab rate + fixed charges + FPA + QTR, plus 18% GST and a TV fee. Tariff is uniform across DISCOs; FPA, QTR and fixed charges can differ per bill.
+- Protected consumer: about 200 units or less per month for the last 6 months; pays a lower rate.
+- Check a bill online with the 14-digit reference number at bill.pitc.com.pk or the official DISCO website.
+
+## Gas
+- Bill = MMBTU x slab rate + fixed charges + GST. Reported domestic rates range from about Rs 121 to Rs 4,200 per MMBTU depending on category and slab; use the rate on your bill.
+
+## Solar
+- Net metering netted exported units 1:1. Net billing pays a lower buyback rate (sources report Rs 8.13 to Rs 13/unit) and applies to new connections; agreements signed before 9 February 2026 reportedly keep old terms. Rules are still changing.
+
+## Contact
+mrbkglt@gmail.com

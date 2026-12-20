@@ -1,10 +1,171 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "headers": [
-    {"source": "/(.*)", "headers": [
-      {"key": "X-Content-Type-Options", "value": "nosniff"},
-      {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}
-    ]}
-  ]
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/fesco",
+   "destination": "/?disco=fesco",
+   "permanent": true
+  },
+  {
+   "source": "/fesco.html",
+   "destination": "/?disco=fesco",
+   "permanent": true
+  },
+  {
+   "source": "/gepco",
+   "destination": "/?disco=gepco",
+   "permanent": true
+  },
+  {
+   "source": "/gepco.html",
+   "destination": "/?disco=gepco",
+   "permanent": true
+  },
+  {
+   "source": "/hesco",
+   "destination": "/?disco=hesco",
+   "permanent": true
+  },
+  {
+   "source": "/hesco.html",
+   "destination": "/?disco=hesco",
+   "permanent": true
+  },
+  {
+   "source": "/iesco",
+   "destination": "/?disco=iesco",
+   "permanent": true
+  },
+  {
+   "source": "/iesco.html",
+   "destination": "/?disco=iesco",
+   "permanent": true
+  },
+  {
+   "source": "/ke",
+   "destination": "/?disco=k-electric",
+   "permanent": true
+  },
+  {
+   "source": "/ke.html",
+   "destination": "/?disco=k-electric",
+   "permanent": true
+  },
+  {
+   "source": "/lesco",
+   "destination": "/?disco=lesco",
+   "permanent": true
+  },
+  {
+   "source": "/lesco.html",
+   "destination": "/?disco=lesco",
+   "permanent": true
+  },
+  {
+   "source": "/mepco",
+   "destination": "/?disco=mepco",
+   "permanent": true
+  },
+  {
+   "source": "/mepco.html",
+   "destination": "/?disco=mepco",
+   "permanent": true
+  },
+  {
+   "source": "/pesco",
+   "destination": "/?disco=pesco",
+   "permanent": true
+  },
+  {
+   "source": "/pesco.html",
+   "destination": "/?disco=pesco",
+   "permanent": true
+  },
+  {
+   "source": "/qesco",
+   "destination": "/?disco=qesco",
+   "permanent": true
+  },
+  {
+   "source": "/qesco.html",
+   "destination": "/?disco=qesco",
+   "permanent": true
+  },
+  {
+   "source": "/sepco",
+   "destination": "/?disco=sepco",
+   "permanent": true
+  },
+  {
+   "source": "/sepco.html",
+   "destination": "/?disco=sepco",
+   "permanent": true
+  },
+  {
+   "source": "/tesco",
+   "destination": "/?disco=tesco",
+   "permanent": true
+  },
+  {
+   "source": "/tesco.html",
+   "destination": "/?disco=tesco",
+   "permanent": true
+  },
+  {
+   "source": "/gas",
+   "destination": "/?tab=gas",
+   "permanent": true
+  },
+  {
+   "source": "/gas.html",
+   "destination": "/?tab=gas",
+   "permanent": true
+  },
+  {
+   "source": "/water",
+   "destination": "/?tab=water",
+   "permanent": true
+  },
+  {
+   "source": "/water.html",
+   "destination": "/?tab=water",
+   "permanent": true
+  },
+  {
+   "source": "/internet",
+   "destination": "/?tab=net",
+   "permanent": true
+  },
+  {
+   "source": "/internet.html",
+   "destination": "/?tab=net",
+   "permanent": true
+  },
+  {
+   "source": "/split",
+   "destination": "/?tab=split",
+   "permanent": true
+  },
+  {
+   "source": "/split.html",
+   "destination": "/?tab=split",
+   "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ]
 }

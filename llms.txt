@@ -1,35 +1,19 @@
 # UtilityBill.pk
-> Free Pakistan utility bill calculators: electricity (all DISCOs and K-Electric), gas (SNGPL/SSGC), water, internet and phone taxes, net metering vs net billing, solar payback and bill splitting. Estimates only; not affiliated with NEPRA, OGRA or any utility company.
+> Free Pakistan utility bill calculators (electricity, gas, water, internet and phone taxes, net metering vs net billing, solar payback, bill splitting) and Roman Urdu guides. Estimates only; not affiliated with NEPRA, OGRA or any utility company. Full key facts: https://utilitybill.vercel.app/llms-full.txt
 
-## Main tools
-- [Utility bill calculator (all utilities)](https://utilitybill.vercel.app/)
-- [Gas bill estimator](https://utilitybill.vercel.app/gas)
-- [Water bill estimator](https://utilitybill.vercel.app/water)
-- [Internet and phone tax calculator](https://utilitybill.vercel.app/internet)
-- [Split bills and monthly total](https://utilitybill.vercel.app/split)
+## Tools
+- [Utility bill calculators](https://utilitybill.vercel.app/): electricity, gas, water, internet and phone, split and total, solar
 
 ## Guides (Roman Urdu)
-- [Bijli ka Bill Online Kaise Check Karein (MEPCO, LESCO, IESCO, FESCO)](https://utilitybill.vercel.app/guides/electricity-bill-online-check)
 - [Bijli ka Bill Kaise Calculate Karein: Slab, FPA, QTR aur GST Samjhein](https://utilitybill.vercel.app/guides/bijli-ka-bill-kaise-calculate-karein)
-- [Protected Bijli Consumer Kaun Hota Hai aur Kaise Bante Hain?](https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain)
-- [Net Metering aur Net Billing Mein Kya Farq Hai? (Solar 2026)](https://utilitybill.vercel.app/guides/net-metering-aur-net-billing-mein-farq)
+- [Bijli, Gas aur Internet ka Bill Kaise Baantein aur Monthly Budget Banayein](https://utilitybill.vercel.app/guides/bill-split-aur-monthly-budget)
+- [Pakistan ki Bijli Companies (DISCOs): Aap Ke Ilaqay Ko Kaun Si Company Bijli Deti Hai?](https://utilitybill.vercel.app/guides/disco-companies-pakistan)
 - [Bijli ka Bill Kam Karne ke 8 Asaan Tareeqay](https://utilitybill.vercel.app/guides/electricity-bill-kam-karne-ke-tareeqay)
+- [Bijli ka Bill Online Kaise Check Karein (MEPCO, LESCO, IESCO, FESCO)](https://utilitybill.vercel.app/guides/electricity-bill-online-check)
+- [Gas ka Bill Kaise Calculate Karein (SNGPL aur SSGC)](https://utilitybill.vercel.app/guides/gas-bill-kaise-calculate-karein)
+- [Internet aur Mobile Bill Par Tax Kaise Nikalein (Cost per GB ke Saath)](https://utilitybill.vercel.app/guides/internet-aur-mobile-bill-par-tax)
+- [Net Metering aur Net Billing Mein Kya Farq Hai? (Solar 2026)](https://utilitybill.vercel.app/guides/net-metering-aur-net-billing-mein-farq)
+- [Protected Bijli Consumer Kaun Hota Hai aur Kaise Bante Hain?](https://utilitybill.vercel.app/guides/protected-consumer-kaise-bante-hain)
 
-## Electricity by company
-- [FESCO bill calculator](https://utilitybill.vercel.app/fesco)
-- [GEPCO bill calculator](https://utilitybill.vercel.app/gepco)
-- [HESCO bill calculator](https://utilitybill.vercel.app/hesco)
-- [IESCO bill calculator](https://utilitybill.vercel.app/iesco)
-- [K-Electric bill calculator](https://utilitybill.vercel.app/ke)
-- [LESCO bill calculator](https://utilitybill.vercel.app/lesco)
-- [MEPCO bill calculator](https://utilitybill.vercel.app/mepco)
-- [PESCO bill calculator](https://utilitybill.vercel.app/pesco)
-- [QESCO bill calculator](https://utilitybill.vercel.app/qesco)
-- [SEPCO bill calculator](https://utilitybill.vercel.app/sepco)
-- [TESCO bill calculator](https://utilitybill.vercel.app/tesco)
-
-## Notes
-- Electricity base slab rates were last checked in November 2026 (unprotected: about Rs 22.44 to Rs 47.69 per unit before taxes).
-- Gas, water and internet figures depend on the rates printed on the user's own bill.
-- Net metering vs net billing buyback rates vary by source and change often; verify with the DISCO or NEPRA.
-- Contact: mrbkglt@gmail.com
+## About
+- [Methodology, sources and contact](https://utilitybill.vercel.app/about)
